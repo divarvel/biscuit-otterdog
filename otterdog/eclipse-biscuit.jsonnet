@@ -337,6 +337,20 @@ orgs.newOrg('technology.biscuit', 'eclipse-biscuit') {
             "netlify"
           ],
           deployment_branch_policy: "selected",
+          secrets: [
+            orgs.newEnvSecret('CELLAR_BUCKET') {
+              value: "********",
+            },
+            orgs.newEnvSecret('CELLAR_KEY_ID') {
+              value: "********",
+            },
+            orgs.newEnvSecret('CELLAR_KEY_SECRET') {
+              value: "********",
+            },
+            orgs.newEnvSecret('NETLIFY_TOKEN') {
+              value: "********",
+            },
+          ],
         },
       ],
     },
